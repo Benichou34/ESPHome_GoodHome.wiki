@@ -1,5 +1,3 @@
-# Disassembly
-
 ## Warning
 Electric heaters are hard-wired into household electrical circuits, and like any electrical repair, extreme caution is required. Please, make sure the power is off before working on the heater.
 **You are solely responsible for your own safety.** 
